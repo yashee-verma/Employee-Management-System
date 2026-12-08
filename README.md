@@ -104,14 +104,6 @@ The main application interface provides employee registration, searching, displa
 
 The promotion functionality allows users to update an employee's designation and increase their annual salary.
 
-#### Enter New Designation
-
-![Designation Promotion](screenshots/namepromotion.png)
-
-#### Enter Salary Increment
-
-![Salary Promotion](screenshots/salarypromotion.png)
-
 #### Employee Successfully Promoted
 
 ![Promotion Result](screenshots/promoted.png)
