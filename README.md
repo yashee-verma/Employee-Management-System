@@ -176,7 +176,7 @@ The DECIMAL data type is used for salary values to maintain monetary precision.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Employee-Management-System.git
+git clone https://github.com/yashee-verma/Employee-Management-System.git
 cd Employee-Management-System
 ```
 
