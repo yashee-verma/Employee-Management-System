@@ -84,10 +84,8 @@ Employee-Management-System/
     |-- duplication_validation.png
     |-- inputvalidation.png
     |-- mysqlintegration.png
-    |-- namepromotion.png
     |-- negativesalary.png
     |-- promoted.png
-    |-- salarypromotion.png
     |-- validamount.png
     |-- validemail.png
 ```
